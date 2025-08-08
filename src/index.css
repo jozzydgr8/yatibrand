@@ -1,13 +1,55 @@
-body {
+body{
+  font-family: "podkova";
+}
+h3, h2{
+  font-family: "Athiti";
+}
+h1{
+  
+  font-weight: bold;
+  font-family: "Fredoka";
+}
+h2{
+  text-align: center;
+}
+nav{
+  background: black !important;
+}
+section > .container-fluid{
+  padding:5% 7%;
+}
+.row{
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.video-background {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
 }
+
+.video-background video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: -1; /* Puts the video behind the content */
+}
+
+.content {
+  position: relative;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 7% 7%;
+  height:100vh;
+  text-align: left;
+  z-index: 1; /* Ensures content appears over the video */
+}
+
