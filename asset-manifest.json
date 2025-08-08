@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/yatibrand/static/css/main.df5499bf.css",
+    "main.js": "/yatibrand/static/js/main.e8b697f4.js",
+    "static/js/453.d15b8b57.chunk.js": "/yatibrand/static/js/453.d15b8b57.chunk.js",
+    "static/media/yativideo.mp4": "/yatibrand/static/media/yativideo.4ca3e72b25b3767d13cb.mp4",
+    "static/media/shirtdemo-removebg-preview.png": "/yatibrand/static/media/shirtdemo-removebg-preview.423cd7140f02d2fb4cd5.png",
+    "static/media/yati-girl-sport.jpg": "/yatibrand/static/media/yati-girl-sport.2afad43fe6f9fdeb957e.jpg",
+    "static/media/yati-event.jpg": "/yatibrand/static/media/yati-event.7db0d680c4440eb7c15a.jpg",
+    "static/media/yat-girl.jpeg": "/yatibrand/static/media/yat-girl.19ab6841908e03815ee0.jpeg",
+    "static/media/yati-logo.png": "/yatibrand/static/media/yati-logo.03fd251105c2e69de4a2.png",
+    "index.html": "/yatibrand/index.html",
+    "main.df5499bf.css.map": "/yatibrand/static/css/main.df5499bf.css.map",
+    "main.e8b697f4.js.map": "/yatibrand/static/js/main.e8b697f4.js.map",
+    "453.d15b8b57.chunk.js.map": "/yatibrand/static/js/453.d15b8b57.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df5499bf.css",
+    "static/js/main.e8b697f4.js"
+  ]
+}
